@@ -1,0 +1,194 @@
+[
+  {
+    "id": 1,
+    "name": "Pickford",
+    "role": "GOL",
+    "number": 1
+  },
+  {
+    "id": 2,
+    "name": "ticolé",
+    "role": "GOL",
+    "number": 2
+  },
+  {
+    "id": 3,
+    "name": "joao goleiro",
+    "role": "GOL",
+    "number": 3
+  },
+  {
+    "id": 4,
+    "name": "Trakina",
+    "role": "ZAG",
+    "number": 1
+  },
+  {
+    "id": 5,
+    "name": "Marcos",
+    "role": "ZAG",
+    "number": 3
+  },
+  {
+    "id": 6,
+    "name": "João",
+    "role": "LAT",
+    "number": 4
+  },
+  {
+    "id": 7,
+    "name": "Bryan",
+    "role": "VOL",
+    "number": 5
+  },
+  {
+    "id": 8,
+    "name": "Heberton",
+    "role": "MEI",
+    "number": 6
+  },
+  {
+    "id": 9,
+    "name": "yan",
+    "role": "MEI",
+    "number": 7
+  },
+  {
+    "id": 10,
+    "name": "Micha",
+    "role": "MEI",
+    "number": 8
+  },
+  {
+    "id": 11,
+    "name": "Japa",
+    "role": "ZAG",
+    "number": 9
+  },
+  {
+    "id": 12,
+    "name": "VinniNelli",
+    "role": "VOL",
+    "number": 10
+  },
+  {
+    "id": 13,
+    "name": "leozin",
+    "role": "MEI",
+    "number": 11
+  },
+  {
+    "id": 14,
+    "name": "Cafu",
+    "role": "LAT",
+    "number": 12
+  },
+  {
+    "id": 15,
+    "name": "Taffarel",
+    "role": "ATA",
+    "number": 13
+  },
+  {
+    "id": 16,
+    "name": "Kelvin",
+    "role": "MEI",
+    "number": 14
+  },
+  {
+    "id": 17,
+    "name": "Rato",
+    "role": "ZAG",
+    "number": 15
+  },
+  {
+    "id": 18,
+    "name": "Renato",
+    "role": "MEI",
+    "number": 16
+  },
+  {
+    "id": 19,
+    "name": "Lucas Levi",
+    "role": "LAT",
+    "number": 17
+  },
+  {
+    "id": 20,
+    "name": "paulista",
+    "role": "ATA",
+    "number": 18
+  },
+  {
+    "id": 21,
+    "name": "Salah",
+    "role": "MEI",
+    "number": 19
+  },
+  {
+    "id": 22,
+    "name": "Júlio César",
+    "role": "ZAG",
+    "number": 20
+  },
+  {
+    "id": 23,
+    "name": "Betão",
+    "role": "ATA",
+    "number": 21
+  },
+  {
+    "id": 24,
+    "name": "croco",
+    "role": "VOL",
+    "number": 22
+  },
+  {
+    "id": 25,
+    "name": "Léo NaNe",
+    "role": "ATA",
+    "number": 23
+  },
+  {
+    "id": 26,
+    "name": "Jonilson",
+    "role": "ATA",
+    "number": 24
+  },
+  {
+    "id": 27,
+    "name": "Cláudio",
+    "role": "ATA",
+    "number": 25
+  },
+  {
+    "id": 28,
+    "name": "Pêpi",
+    "role": "VOL",
+    "number": 26
+  },
+  {
+    "id": 29,
+    "name": "Igor",
+    "role": "ATA",
+    "number": 27
+  },
+  {
+    "id": 30,
+    "name": "Rafael Martins",
+    "role": "VOL",
+    "number": 28
+  },
+  {
+    "id": 31,
+    "name": "TH",
+    "role": "VOL",
+    "number": 29
+  },
+  {
+    "id": 32,
+    "name": "CALIXTO",
+    "role": "MEI",
+    "number": 30
+  }
+]
