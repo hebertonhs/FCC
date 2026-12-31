@@ -8,3 +8,4 @@ Dados adicionais da versão anterior são migrados localmente; a v3 preserva edi
 Para testar com o elenco original sem apagar seus dados antigos, abra uma janela anônima.
 Administração é apenas demonstrativa, sem autenticação segura; não publique como administração real. Alterações são locais, não compartilhadas. Votação ainda não integrada.
 # FCC
+.
